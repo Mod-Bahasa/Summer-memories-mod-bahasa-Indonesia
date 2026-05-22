@@ -7,7 +7,7 @@ Game *Summer Memories Plus* yang sudah langsung terintegrasi dengan mod translas
 ## ℹ️ Informasi Game
 * **Developer:** DojinOtome / Kagura Games
 * **Versi Game:** v2.03 Deluxe Edition Unrated GOG (Pre-patched)
-* **Platform:** Windows
+* **Platform:** Windows (bisa pakai emulator joiplay)
 * **Genre:** 2D Game, 2DCG, Male Protagonist, Slice of Life, Simulator, Multiple Endings
 * **Thread Original:** [F95Zone Thread](https://f95zone.to/threads/summer-memories-plus-v2-03-deluxe-edition-unrated-gog-dojinotome-kagura-games.54613/)
 
@@ -15,6 +15,7 @@ Game *Summer Memories Plus* yang sudah langsung terintegrasi dengan mod translas
 
 ## 💾 Link Download
 Silakan klik tombol di bawah ini untuk mengunduh game:
+size download: 871,23MB
 
 [![MediaFire](https://img.shields.io/badge/DOWNLOAD-VIA_MEDIAFIRE-brightgreen?style=for-the-badge&logo=mediafire&logoColor=white)](https://sfl.gl/EZjoD)
 
