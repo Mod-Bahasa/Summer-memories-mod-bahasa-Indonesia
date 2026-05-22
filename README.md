@@ -14,7 +14,8 @@ Game *Summer Memories Plus* yang sudah langsung terintegrasi dengan mod translas
 ---
 
 ## 💾 Link Download
-Silakan klik tombol di bawah ini untuk mengunduh game:
+Silakan klik tombol di bawah ini untuk mengunduh game
+
 size download: 871,23MB
 
 [![MediaFire](https://img.shields.io/badge/DOWNLOAD-VIA_MEDIAFIRE-brightgreen?style=for-the-badge&logo=mediafire&logoColor=white)](https://sfl.gl/EZjoD)
