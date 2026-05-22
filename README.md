@@ -1,6 +1,6 @@
 # 🌸 Summer Memories Plus - v2.03 Deluxe Edition [Bahasa Indonesia]
 
-Game *Summer Memories Plus* yang sudah langsung terintegrasi dengan mod translasi Bahasa Indonesia. Translasi dibuat secara manual dengan gaya bahasa santai dan non-baku agar dialog terasa natural saat dimainkan.
+Game *Summer Memories Plus* yang sudah langsung terintegrasi dengan mod translasi Bahasa Indonesia.
 
 ---
 
